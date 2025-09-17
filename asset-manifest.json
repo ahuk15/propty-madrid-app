@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/propty-madrid-app/static/css/main.31d6cfe0.css",
+    "main.js": "/propty-madrid-app/static/js/main.8567ec3f.js",
+    "static/js/453.84492766.chunk.js": "/propty-madrid-app/static/js/453.84492766.chunk.js",
+    "index.html": "/propty-madrid-app/index.html",
+    "main.8567ec3f.js.map": "/propty-madrid-app/static/js/main.8567ec3f.js.map",
+    "453.84492766.chunk.js.map": "/propty-madrid-app/static/js/453.84492766.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.8567ec3f.js"
+  ]
+}
